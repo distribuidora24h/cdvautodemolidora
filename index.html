@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CDV Auto Demolidora | Autopeças para carros, motos, caminhões e utilitários</title>
+<meta name="description" content="CDV Auto Demolidora: catálogo de autopeças para carros, motos, caminhões e utilitários. Consulte disponibilidade e solicite orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#141618">
+<meta property="og:title" content="CDV Auto Demolidora">
+<meta property="og:description" content="Autopeças para diversos tipos de veículos. Solicite orçamento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="site-header" id="topo">
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="CDV Auto Demolidora, início">
+      <!-- Para usar o logotipo definitivo: <img src="assets/images/logo/logo.svg" alt="CDV Auto Demolidora"> -->
+      <span class="brand-mark">CDV</span><span class="brand-name">Auto Demolidora</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="menu" class="nav" aria-label="Principal">
+      <a href="#inicio">Início</a>
+      <a href="#empresa">A empresa</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato">Contato</a>
+      <button type="button" class="btn btn-red btn-sm" data-wa>Solicitar orçamento</button>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">Autopeças &middot; Demolição de veículos</p>
+      <h1>Peças certas para manter o seu veículo em movimento.</h1>
+      <p class="lead">Catálogo de autopeças para carros, motos, caminhões e utilitários. Encontre a peça e consulte disponibilidade e valor diretamente pelo WhatsApp.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="#catalogo">Explorar catálogo</a>
+        <button type="button" class="btn btn-outline" data-wa>Solicitar orçamento</button>
+      </div>
+    </div>
+    <figure class="hero-media" id="heroMedia">
+      <img src="assets/images/banners/hero.jpg" alt="Fotografia da CDV Auto Demolidora" width="800" height="1000" onerror="this.parentNode.classList.add('is-empty');this.remove()">
+      <figcaption class="placeholder-note">Espaço reservado para fotografia &middot; assets/images/banners/hero.jpg</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="empresa">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow dark">A empresa</p>
+      <h2>Autopeças com atendimento direto e objetivo.</h2>
+    </div>
+    <div class="about-body">
+      <p>A CDV Auto Demolidora atua com autopeças para diferentes tipos de veículos, reunindo em um só lugar opções para carros, motos, caminhões e utilitários.</p>
+      <p>Neste site você consulta o catálogo, identifica a peça e fala com a equipe pelo WhatsApp para confirmar disponibilidade e valor.</p>
+      <p class="pending">Texto institucional provisório. Substituir pela história e informações oficiais da empresa.</p>
+      <div class="about-media" id="aboutMedia">
+        <img src="assets/images/company/empresa.jpg" alt="Instalações da CDV Auto Demolidora" loading="lazy" width="900" height="500" onerror="this.parentNode.classList.add('is-empty');this.remove()">
+        <span class="placeholder-note">Espaço reservado &middot; assets/images/company/empresa.jpg</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-gray" id="catalogo">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow dark">Catálogo</p>
+        <h2>Peças por tipo de veículo.</h2>
+      </div>
+      <p class="muted">Os itens abaixo são demonstrativos e não representam estoque real. A lista oficial será adicionada em <code>js/catalog.js</code>.</p>
+    </div>
+
+    <div class="tools">
+      <div class="filters" role="group" aria-label="Filtrar por tipo de veículo" id="filters"></div>
+      <label class="search">
+        <span class="sr">Pesquisar peças</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input type="search" id="searchInput" placeholder="Pesquisar peça, marca ou código" autocomplete="off">
+      </label>
+    </div>
+    <p class="count" id="resultCount" aria-live="polite"></p>
+    <div class="grid" id="catalogGrid"></div>
+    <div class="empty" id="emptyState" hidden>
+      <p>Nenhuma peça encontrada para esta busca.</p>
+      <button type="button" class="btn btn-dark btn-sm" id="askNotFound">Perguntar pelo WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="diferenciais">
+  <div class="wrap">
+    <p class="eyebrow dark">Diferenciais</p>
+    <h2 class="narrow">O que você encontra ao falar com a CDV.</h2>
+    <ol class="diff">
+      <li><span>01</span><div><h3>Diversos tipos de veículo</h3><p>Carros, motos, caminhões, utilitários e outros veículos em um único catálogo.</p></div></li>
+      <li><span>02</span><div><h3>Consulta direta pelo WhatsApp</h3><p>Cada peça gera uma mensagem pronta, sem cadastro e sem etapas desnecessárias.</p></div></li>
+      <li><span>03</span><div><h3>Catálogo organizado</h3><p>Filtros por tipo de veículo e pesquisa por nome, marca, aplicação ou código.</p></div></li>
+      <li><span>04</span><div><h3>Informações por peça</h3><p>Categoria, marca, aplicação e referência exibidas quando disponíveis.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="quote" id="orcamento">
+  <div class="wrap quote-in">
+    <div>
+      <p class="eyebrow">Orçamento</p>
+      <h2>Não achou a peça? Fale com a gente.</h2>
+      <p class="lead">Informe o veículo e a peça que procura. Abriremos o WhatsApp com a mensagem pronta.</p>
+    </div>
+    <form id="quoteForm" novalidate>
+      <label>Veículo (marca, modelo e ano)<input name="veiculo" type="text" placeholder="Ex.: modelo e ano" required></label>
+      <label>Peça procurada<input name="peca" type="text" placeholder="Ex.: nome da peça" required></label>
+      <p class="form-error" id="quoteError" role="alert" hidden>Preencha o veículo e a peça.</p>
+      <button type="submit" class="btn btn-red">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="contato">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow dark">Contato</p>
+      <h2>Atendimento.</h2>
+      <dl class="info">
+        <div><dt>Endereço</dt><dd data-cfg="address">A informar</dd></div>
+        <div><dt>Telefone</dt><dd data-cfg="phone">A informar</dd></div>
+        <div><dt>WhatsApp</dt><dd data-cfg="whatsappLabel">A informar</dd></div>
+        <div><dt>Horário</dt><dd data-cfg="hours">A informar</dd></div>
+        <div><dt>Redes sociais</dt><dd id="socials">A informar</dd></div>
+      </dl>
+      <button type="button" class="btn btn-dark" data-wa>Chamar no WhatsApp</button>
+    </div>
+    <div class="map" id="mapBox">
+      <span class="placeholder-note">Mapa a incluir &middot; defina mapEmbedUrl em js/whatsapp.js</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div><span class="brand-mark">CDV</span> <span class="brand-name">Auto Demolidora</span></div>
+    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#empresa">A empresa</a><a href="#catalogo">Catálogo</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></nav>
+    <p>&copy; <span id="year"></span> CDV Auto Demolidora. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="js/whatsapp.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
